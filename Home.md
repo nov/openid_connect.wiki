@@ -8,7 +8,7 @@
 
 ### Advanced Features
 
-* [[Discovery|Discovery]]
+* [[Discovery|Client-Discovery]]
 * [[Dynamic Client Registration|Client-Registration]]
 
 ## as OpenID Connect Server
