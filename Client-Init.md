@@ -25,9 +25,9 @@ If your client is Public Client, then omit `secret`.
 
 ## Customization
 
-You can optionally specify `authorization_endpoint` and/or `token_endpoint` as absolute/relative URLs.
+You can optionally specify `authorization_endpoint`, `token_endpoint` and/or `userinfo_endpoint` as absolute/relative URLs.
 
-If the host component of `authorization_endpoint` and `token_endpoint` are different, you'll specify absolute URLs.
+If any of 3 endpoints have different host component from others, specify absolute URLs for each.
 In that case, you can omit `host` param.
 
 ```ruby
@@ -41,7 +41,8 @@ client = OpenIDConnect::Client.new(
 )
 ```
 
-If the host of 2 endpoints are same, but the path isn't mach rack-oauth2 default, you'll specify `host` and relative URLs.
+If all 3 endpoints have same host componets, but the path isn't mach rack-oauth2 default, specify relative URLs for those 3.
+In this case, you need to specify `host` param too.
 
 ```ruby
 client = OpenIDConnect::Client.new(
