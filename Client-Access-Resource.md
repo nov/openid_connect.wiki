@@ -13,7 +13,8 @@ access_token.get 'https://resource.server.example.com/me/feed'
 
 ## UserInfo API
 
-`OpenIDConnect::AccessToken` class is provided for UserInfo API access.
+`OpenIDConnect::AccessToken` extends `Rack::OAuth2::AccessToken::Bearer` for better UserInfo API access.
+Instead, it requires `client` attribute when initializing.
 
 ```ruby
 client = OpenIDConnect::Client.new(
