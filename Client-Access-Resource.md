@@ -4,6 +4,13 @@ Once you got an access token, how to use it is out of openid_connect gem's scope
 
 [Use rack-oauth2 gem](https://github.com/nov/rack-oauth2/wiki/Client-Access-Resource) for such purpose.
 
+```ruby
+access_token = Rack::OAuth2::AccessToken::Bearer.new(
+  access_token: 'a105a71a4071f7faa3b...'
+)
+access_token.get 'https://resource.server.example.com/me/feed'
+```
+
 ## UserInfo API
 
 `OpenIDConnect::AccessToken` class is provided for UserInfo API access.
@@ -11,7 +18,7 @@ Once you got an access token, how to use it is out of openid_connect gem's scope
 ```ruby
 client = OpenIDConnect::Client.new(
   identifier:'client_id',
-  host: 'server.example.com'
+  userinfo_endpoint: 'https://resource.server.example.com/userinfo'
 )
 access_token = OpenIDConnect::AccessToken.new(
   access_token: 'access_token',
