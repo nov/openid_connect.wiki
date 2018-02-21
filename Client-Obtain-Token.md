@@ -31,3 +31,6 @@ client.authorization_code = code
 access_token = client.access_token! # => OpenIDConnect::AccessToken
 id_token = OpenIDConnect::ResponseObject::IdToken.decode access_token.id_token, public_key # => OpenIDConnect::ResponseObject::IdToken
 ```
+
+If your OAuth Server requires JWT bearer client assertion (a.k.a. `private_key_jwt`) like iGov-complient IdPs, follow this gist.
+https://gist.github.com/nov/98d26044e2f7c5b7d8fdba2b9bd101b4
