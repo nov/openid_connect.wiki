@@ -30,6 +30,6 @@ Since openid_connect gem uses its sub-protocol gems for some of its features, yo
 
 ```ruby
 Rack::OAuth2.logger = Rails.logger
-Webfinger.logger = Rails.logger
+WebFinger.logger = Rails.logger
 SWD.logger = Rails.logger
 ```
