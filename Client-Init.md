@@ -41,7 +41,7 @@ client = OpenIDConnect::Client.new(
 )
 ```
 
-If all 3 endpoints have same host componets, but the path isn't mach rack-oauth2 default, specify relative URLs for those 3.
+If all 3 endpoints have same host components, but the path isn't mach rack-oauth2 default, specify relative URLs for those 3.
 In this case, you need to specify `host` param too.
 
 ```ruby
